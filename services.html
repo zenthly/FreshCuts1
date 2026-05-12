@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services — FreshCuts</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== PRELOADER ===== -->
+    <div class="preloader" id="preloader">
+        <div class="preloader__spinner"></div>
+    </div>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <i class="fas fa-cut"></i> FreshCuts
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav" id="navMenu">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Home</a></li>
+                    <li><a href="services.html" class="nav__link active">Services</a></li>
+                    <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+                    <li><a href="about.html" class="nav__link">About</a></li>
+                    <li><a href="contact.html" class="nav__link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== PAGE HERO ===== -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Our Services</h1>
+            <p>Professional grooming services at fair prices.</p>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="section">
+        <div class="container">
+            <div class="services__grid stagger-children">
+                <div class="card service-card anim-fade-up">
+                    <div class="service-card__img"><i class="fas fa-cut"></i></div>
+                    <h3 class="card__title">Classic Haircut</h3>
+                    <span class="card__price">5,000 RWF</span>
+                    <p class="card__text">A precise cut tailored to your style — fades, tapers, textured cuts, and more.</p>
+                    <ul class="service-card__features">
+                        <li><i class="fas fa-check"></i> Consultation & style advice</li>
+                        <li><i class="fas fa-check"></i> Precision clipper & scissor work</li>
+                        <li><i class="fas fa-check"></i> Hot towel finish</li>
+                        <li><i class="fas fa-check"></i> Styling product applied</li>
+                    </ul>
+                </div>
+                <div class="card service-card anim-fade-up">
+                    <div class="service-card__img"><i class="fas fa-smile"></i></div>
+                    <h3 class="card__title">Beard Trim & Shape</h3>
+                    <span class="card__price">3,000 RWF</span>
+                    <p class="card__text">Shape, line-up, and moisturize your beard for a clean, sharp look.</p>
+                    <ul class="service-card__features">
+                        <li><i class="fas fa-check"></i> Hot towel prep</li>
+                        <li><i class="fas fa-check"></i> Precise line-up & shaping</li>
+                        <li><i class="fas fa-check"></i> Beard oil & balm applied</li>
+                        <li><i class="fas fa-check"></i> Finished with a warm rinse</li>
+                    </ul>
+                </div>
+                <div class="card service-card anim-fade-up">
+                    <div class="service-card__img"><i class="fas fa-spa"></i></div>
+                    <h3 class="card__title">Hot Towel Shave</h3>
+                    <span class="card__price">7,000 RWF</span>
+                    <p class="card__text">Traditional straight razor shave with hot towels and premium aftershave.</p>
+                    <ul class="service-card__features">
+                        <li><i class="fas fa-check"></i> Steam towel prep (2 rounds)</li>
+                        <li><i class="fas fa-check"></i> Straight razor precision shave</li>
+                        <li><i class="fas fa-check"></i> Cold towel close</li>
+                        <li><i class="fas fa-check"></i> Aftershave balm & moisturizer</li>
+                    </ul>
+                </div>
+                <div class="card service-card anim-fade-up">
+                    <div class="service-card__img"><i class="fas fa-child"></i></div>
+                    <h3 class="card__title">Kids Haircut</h3>
+                    <span class="card__price">3,500 RWF</span>
+                    <p class="card__text">Friendly, patient service for our youngest clients (ages 3–12).</p>
+                    <ul class="service-card__features">
+                        <li><i class="fas fa-check"></i> Kid-friendly consultation</li>
+                        <li><i class="fas fa-check"></i> Gentle cutting techniques</li>
+                        <li><i class="fas fa-check"></i> Lollipop included!</li>
+                        <li><i class="fas fa-check"></i> Style guidance for parents</li>
+                    </ul>
+                </div>
+                <div class="card service-card anim-fade-up">
+                    <div class="service-card__img"><i class="fas fa-tint"></i></div>
+                    <h3 class="card__title">Hair Wash & Style</h3>
+                    <span class="card__price">4,000 RWF</span>
+                    <p class="card__text">Deep cleanse, conditioner treatment, and professional styling.</p>
+                    <ul class="service-card__features">
+                        <li><i class="fas fa-check"></i> Shampoo & deep conditioner</li>
+                        <li><i class="fas fa-check"></i> Scalp massage</li>
+                        <li><i class="fas fa-check"></i> Blow dry & style</li>
+                        <li><i class="fas fa-check"></i> Product application</li>
+                    </ul>
+                </div>
+                <div class="card service-card anim-fade-up">
+                    <div class="service-card__img"><i class="fas fa-gem"></i></div>
+                    <h3 class="card__title">VIP Grooming Package</h3>
+                    <span class="card__price">15,000 RWF</span>
+                    <p class="card__text">The full experience — haircut, beard trim, hot towel shave, and wash.</p>
+                    <ul class="service-card__features">
+                        <li><i class="fas fa-check"></i> Classic haircut</li>
+                        <li><i class="fas fa-check"></i> Beard trim & shape</li>
+                        <li><i class="fas fa-check"></i> Hot towel shave</li>
+                        <li><i class="fas fa-check"></i> Hair wash & style</li>
+                        <li><i class="fas fa-check"></i> Complimentary drink</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section__title anim-fade-up">Ready to Look Your Best?</h2>
+            <p class="section__desc anim-fade-up">Book your appointment in seconds via WhatsApp.</p>
+            <div class="section__action anim-fade-up">
+                <a href="https://wa.me/250788000000" target="_blank" class="btn btn--whatsapp btn--lg">
+                    <i class="fab fa-whatsapp"></i> Book Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__col">
+                <h3><i class="fas fa-cut"></i> FreshCuts</h3>
+                <p>Premium barbershop in Kigali, Rwanda. Walk in looking good, walk out feeling sharper.</p>
+                <div class="footer__social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer__col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> KG 123 St, Kigali</li>
+                    <li><i class="fas fa-phone"></i> +250 788 000 000</li>
+                    <li><i class="fas fa-envelope"></i> hello@freshcuts.rw</li>
+                    <li><i class="fab fa-whatsapp"></i> +250 788 000 000</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <p>&copy; 2026 FreshCuts. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== FLOATING WHATSAPP ===== -->
+    <a href="https://wa.me/250788000000" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ===== THEME TOGGLE ===== -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

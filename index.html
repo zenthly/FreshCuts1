@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshCuts — Best Barber Shop in Kigali</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== PRELOADER ===== -->
+    <div class="preloader" id="preloader">
+        <div class="preloader__spinner"></div>
+    </div>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <i class="fas fa-cut"></i> FreshCuts
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav" id="navMenu">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link active">Home</a></li>
+                    <li><a href="services.html" class="nav__link">Services</a></li>
+                    <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+                    <li><a href="about.html" class="nav__link">About</a></li>
+                    <li><a href="contact.html" class="nav__link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+        <div class="hero-blobs">
+            <div class="hero-blob hero-blob--1"></div>
+            <div class="hero-blob hero-blob--2"></div>
+            <div class="hero-blob hero-blob--3"></div>
+        </div>
+        <div class="hero__content container">
+            <h1 class="hero__title">
+                Best Barber Shop in <span class="highlight">Kigali</span>
+            </h1>
+            <p class="hero__subtitle">
+                Premium haircuts, beard trims, and hot towel shaves. Walk in looking good, walk out feeling sharper.
+            </p>
+            <div class="hero__cta">
+                <a href="https://wa.me/250788000000" target="_blank" class="btn btn--whatsapp btn--lg">
+                    <i class="fab fa-whatsapp"></i> Book via WhatsApp
+                </a>
+                <a href="services.html" class="btn btn--outline btn--lg">
+                    Our Services <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section__title anim-fade-up">Premium Services</h2>
+            <p class="section__desc anim-fade-up">Top-notch grooming services tailored for the modern gentleman.</p>
+            <div class="cards stagger-children">
+                <div class="card anim-fade-up">
+                    <div class="card__icon"><i class="fas fa-cut"></i></div>
+                    <h3 class="card__title">Classic Haircut</h3>
+                    <p class="card__text">Precision scissors & clipper work. Fade, taper, or textured cut.</p>
+                    <span class="card__price">5,000 RWF</span>
+                </div>
+                <div class="card anim-fade-up">
+                    <div class="card__icon"><i class="fas fa-smile"></i></div>
+                    <h3 class="card__title">Beard Trim</h3>
+                    <p class="card__text">Shape, line-up & moisturize. Hot towel included.</p>
+                    <span class="card__price">3,000 RWF</span>
+                </div>
+                <div class="card anim-fade-up">
+                    <div class="card__icon"><i class="fas fa-spa"></i></div>
+                    <h3 class="card__title">Hot Towel Shave</h3>
+                    <p class="card__text">Traditional straight razor shave with steam & aftershave.</p>
+                    <span class="card__price">7,000 RWF</span>
+                </div>
+            </div>
+            <div class="section__action anim-fade-up">
+                <a href="services.html" class="btn btn--primary">View All Services <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TRUST SECTION ===== -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section__title anim-fade-up">Why Choose FreshCuts</h2>
+            <p class="section__desc anim-fade-up">We don't just cut hair — we craft experiences.</p>
+            <div class="trust__grid stagger-children">
+                <div class="trust__item anim-scale-in">
+                    <i class="fas fa-star"></i>
+                    <h4>5-Star Service</h4>
+                    <p>Rated #1 barbershop in Kigali</p>
+                </div>
+                <div class="trust__item anim-scale-in">
+                    <i class="fas fa-clock"></i>
+                    <h4>Fast & Efficient</h4>
+                    <p>No waiting — book & get served on time</p>
+                </div>
+                <div class="trust__item anim-scale-in">
+                    <i class="fas fa-hand-sparkles"></i>
+                    <h4>Premium Products</h4>
+                    <p>Top brands for your hair & skin</p>
+                </div>
+                <div class="trust__item anim-scale-in">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>Hygiene First</h4>
+                    <p>Sterilized tools & clean environment</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section__title anim-fade-up">What Our Clients Say</h2>
+            <p class="section__desc anim-fade-up">Real reviews from real gentlemen.</p>
+            <div class="testimonial__grid stagger-children">
+                <div class="testimonial anim-fade-left">
+                    <p class="testimonial__text">"Best fade in Kigali! FreshCuts never disappoints. The team is professional and the atmosphere is unmatched."</p>
+                    <span class="testimonial__author">— Jean Pierre</span>
+                </div>
+                <div class="testimonial anim-fade-up">
+                    <p class="testimonial__text">"I drive from Remera just to get my haircut here. Hot towel shave is an absolute must-try!"</p>
+                    <span class="testimonial__author">— Samuel</span>
+                </div>
+                <div class="testimonial anim-fade-right">
+                    <p class="testimonial__text">"Booked via WhatsApp and was seated within 5 minutes. Clean cuts, clean shop, clean vibes."</p>
+                    <span class="testimonial__author">— David</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__col">
+                <h3><i class="fas fa-cut"></i> FreshCuts</h3>
+                <p>Premium barbershop in Kigali, Rwanda. Walk in looking good, walk out feeling sharper.</p>
+                <div class="footer__social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer__col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> KG 123 St, Kigali</li>
+                    <li><i class="fas fa-phone"></i> +250 788 000 000</li>
+                    <li><i class="fas fa-envelope"></i> hello@freshcuts.rw</li>
+                    <li><i class="fab fa-whatsapp"></i> +250 788 000 000</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <p>&copy; 2026 FreshCuts. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== FLOATING WHATSAPP ===== -->
+    <a href="https://wa.me/250788000000" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ===== THEME TOGGLE ===== -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

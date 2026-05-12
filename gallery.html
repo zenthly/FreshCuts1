@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery — FreshCuts</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Gallery-specific styles */
+        .gallery-filter {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.75rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .gallery-filter button {
+            padding: 0.6rem 1.5rem;
+            border: 2px solid var(--border);
+            border-radius: 50px;
+            background: var(--card-bg);
+            color: var(--text);
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            font-family: inherit;
+            transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .gallery-filter button:hover,
+        .gallery-filter button.active {
+            background: var(--primary);
+            color: #fff;
+            border-color: var(--primary);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(200, 164, 92, 0.3);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .gallery-item {
+            border-radius: var(--radius);
+            overflow: hidden;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 3rem 1.5rem;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            position: relative;
+        }
+
+        .gallery-item::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(200,164,92,0.05), transparent);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .gallery-item:hover::before {
+            opacity: 1;
+        }
+
+        .gallery-item i {
+            font-size: 3.5rem;
+            color: var(--primary);
+            display: block;
+            margin-bottom: 0.75rem;
+            transition: all 0.4s ease;
+        }
+
+        .gallery-item:hover i {
+            transform: scale(1.2) rotate(-5deg);
+        }
+
+        .gallery-item span {
+            display: block;
+            font-weight: 600;
+            font-size: 1rem;
+        }
+
+        .gallery-item small {
+            display: block;
+            color: var(--text-light);
+            font-size: 0.85rem;
+            margin-top: 0.25rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- ===== PRELOADER ===== -->
+    <div class="preloader" id="preloader">
+        <div class="preloader__spinner"></div>
+    </div>
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <i class="fas fa-cut"></i> FreshCuts
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav" id="navMenu">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Home</a></li>
+                    <li><a href="services.html" class="nav__link">Services</a></li>
+                    <li><a href="gallery.html" class="nav__link active">Gallery</a></li>
+                    <li><a href="about.html" class="nav__link">About</a></li>
+                    <li><a href="contact.html" class="nav__link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== PAGE HERO ===== -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Our Gallery</h1>
+            <p>See the quality of our work and the atmosphere of our shop.</p>
+        </div>
+    </section>
+
+    <!-- ===== GALLERY ===== -->
+    <section class="section">
+        <div class="container">
+            <div class="gallery-filter anim-fade-up">
+                <button class="active" data-filter="all">All</button>
+                <button data-filter="haircut">Haircuts</button>
+                <button data-filter="beard">Beard</button>
+                <button data-filter="shop">Shop</button>
+                <button data-filter="team">Team</button>
+            </div>
+
+            <div class="gallery-grid stagger-children">
+                <!-- Haircuts -->
+                <div class="gallery-item anim-scale-in" data-category="haircut">
+                    <div>
+                        <i class="fas fa-cut"></i>
+                        <span>Classic Fade</span>
+                        <small>Haircut</small>
+                    </div>
+                </div>
+                <div class="gallery-item anim-scale-in" data-category="haircut">
+                    <div>
+                        <i class="fas fa-cut"></i>
+                        <span>Textured Crop</span>
+                        <small>Haircut</small>
+                    </div>
+                </div>
+                <div class="gallery-item anim-scale-in" data-category="haircut">
+                    <div>
+                        <i class="fas fa-cut"></i>
+                        <span>Pompadour Style</span>
+                        <small>Haircut</small>
+                    </div>
+                </div>
+                <div class="gallery-item anim-scale-in" data-category="haircut">
+                    <div>
+                        <i class="fas fa-cut"></i>
+                        <span>Buzz Cut</span>
+                        <small>Haircut</small>
+                    </div>
+                </div>
+                <!-- Beard -->
+                <div class="gallery-item anim-scale-in" data-category="beard">
+                    <div>
+                        <i class="fas fa-smile"></i>
+                        <span>Full Beard Trim</span>
+                        <small>Beard</small>
+                    </div>
+                </div>
+                <div class="gallery-item anim-scale-in" data-category="beard">
+                    <div>
+                        <i class="fas fa-smile"></i>
+                        <span>Goatee Style</span>
+                        <small>Beard</small>
+                    </div>
+                </div>
+                <div class="gallery-item anim-scale-in" data-category="beard">
+                    <div>
+                        <i class="fas fa-smile"></i>
+                        <span>Clean Shave</span>
+                        <small>Beard</small>
+                    </div>
+                </div>
+                <!-- Shop -->
+                <div class="gallery-item anim-scale-in" data-category="shop">
+                    <div>
+                        <i class="fas fa-store"></i>
+                        <span>Interior View</span>
+                        <small>Shop</small>
+                    </div>
+                </div>
+                <div class="gallery-item anim-scale-in" data-category="shop">
+                    <div>
+                        <i class="fas fa-store"></i>
+                        <span>Waiting Area</span>
+                        <small>Shop</small>
+                    </div>
+                </div>
+                <div class="gallery-item anim-scale-in" data-category="shop">
+                    <div>
+                        <i class="fas fa-store"></i>
+                        <span>Barber Chairs</span>
+                        <small>Shop</small>
+                    </div>
+                </div>
+                <!-- Team -->
+                <div class="gallery-item anim-scale-in" data-category="team">
+                    <div>
+                        <i class="fas fa-users"></i>
+                        <span>FreshCuts Team</span>
+                        <small>Team</small>
+                    </div>
+                </div>
+                <div class="gallery-item anim-scale-in" data-category="team">
+                    <div>
+                        <i class="fas fa-users"></i>
+                        <span>Eric at Work</span>
+                        <small>Team</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__col">
+                <h3><i class="fas fa-cut"></i> FreshCuts</h3>
+                <p>Premium barbershop in Kigali, Rwanda. Walk in looking good, walk out feeling sharper.</p>
+                <div class="footer__social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer__col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> KG 123 St, Kigali</li>
+                    <li><i class="fas fa-phone"></i> +250 788 000 000</li>
+                    <li><i class="fas fa-envelope"></i> hello@freshcuts.rw</li>
+                    <li><i class="fab fa-whatsapp"></i> +250 788 000 000</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <p>&copy; 2026 FreshCuts. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== FLOATING WHATSAPP ===== -->
+    <a href="https://wa.me/250788000000" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ===== THEME TOGGLE ===== -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
